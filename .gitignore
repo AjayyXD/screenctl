@@ -1,0 +1,16 @@
+# build output
+# (the build/ folder itself is kept via build/.gitkeep)
+build/*
+!build/.gitkeep
+screenctl
+
+# objects / dependency files (in case of an in-tree build)
+*.o
+*.d
+
+# editor / OS noise
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
